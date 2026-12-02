@@ -13,12 +13,12 @@
 Summary:	Robust, small and high performance HTTP and reverse proxy server
 Name:		nginx
 Version:	1.31.10
-Release:	1
+Release:	2
 Group:		System/Servers
 # BSD License (two clause)
 # http://www.freebsd.org/copyright/freebsd-license.html
 License:	BSD
-Url:		https://nginx.net/
+Url:		https://nginx.org
 Source0:	http://nginx.org/download/%{name}-%{version}.tar.gz
 Source1:	https://github.com/sergey-dryabzhinsky/nginx-rtmp-module/archive/refs/tags/v1.2.2-r1.tar.gz
 Source2:	https://github.com/kvspb/nginx-auth-ldap/archive/refs/tags/v1.2.0.tar.gz#/nginx-auth-ldap-1.2.0.tar.gz
